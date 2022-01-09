@@ -1,7 +1,7 @@
 Welcome to the OOP-Ex4 wiki!
 
 
-# # What is the program required to do?
+## What is the program required to do?
 
 The program is meant to simulate graph-like Pokemon game; Using the given agents, capped at 10 moves/sec you have to get as many points as you can.
 
